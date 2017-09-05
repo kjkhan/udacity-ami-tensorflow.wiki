@@ -17,26 +17,26 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 1. Transfer the downloaded file to your AWS EC2 instance.  On Mac and Linux, you can use “scp” (secure copy).  For example (replace xx.xx.xx.xx with your instance's public IP address):
 
-`    scp libcudnn6_6.0.21-1+cuda8.0_amd64.deb aind2@xx.xx.xx.xx:~/`
+    `scp libcudnn6_6.0.21-1+cuda8.0_amd64.deb aind2@xx.xx.xx.xx:~/`
 
 1. Log into the AWS EC2 instance:
 
-	`ssh aind2@xx.xx.xx.xx`
+    `ssh aind2@xx.xx.xx.xx`
 
 1. Upgrade the software distribution and cuds-drivers:
 
-     `sudo apt-get update`
-     `sudo apt-get upgrade`
-     `sudo apt-get install cuda-drivers`
+    `sudo apt-get update`
+    `sudo apt-get upgrade`
+    `sudo apt-get install cuda-drivers`
 
 1. Install the cuDNN deb file:
 
-      `sudo dpkg -i libcudnn6_6.0.21-1+cuda8.0_amd64.deb`
+    `sudo dpkg -i libcudnn6_6.0.21-1+cuda8.0_amd64.deb`
 
 1. Add the path and environment variable to the bashrc script:
 
-      `cd ~`
-      `vim .bashrc`
+    `cd ~`
+    `vim .bashrc`
         
 	Insert the following two lines (the "export LD_LIBRARY..." is one line):
 	> export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
@@ -44,13 +44,13 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 1. Reboot the AWS EC2 instance:
 
-	`sudo reboot`
+    `sudo reboot`
 
 1. Wait 1 minute, log back in, and follow the rest of the project setup instructions, starting with step 2.
 
 1. To check if the GPU is set up correctly, type:
 
-	`nvidia-smi -q | head`
+    `nvidia-smi -q | head`
 
 Optional:  You can “boost” your GPU by the following commands (see http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/accelerated-computing-instances.html#optimize_gpu):
 
