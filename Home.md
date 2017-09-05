@@ -3,7 +3,7 @@ Welcome to the udacity-ami-tensorflow wiki!
 **The problem:**  TensorFlow’s version 1.3 release does not run correctly in the current Udacity AIND AMI. The AMI does not have new enough NVIDIA cuDNN libraries to support v1.3, and unfortunately, its not a one step solution to get it working.
 
 
-So we have two choices:  
+**A solution:**  We have two choices:  
 
 A. Use TensorFlow v1.2 or lower.  To do this, it probably best to reuse a conda environment from a previous project.  Most of these have the requirement for tensorflow == 1.0 or 1.1.
 
@@ -25,18 +25,18 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 1. Upgrade the software distribution and cuds-drivers:
 
-`sudo apt-get update`
-`sudo apt-get upgrade`
-`sudo apt-get install cuda-drivers`
+     `sudo apt-get update`
+     `sudo apt-get upgrade`
+     `sudo apt-get install cuda-drivers`
 
 1. Install the cuDNN deb file:
 
-       `sudo dpkg -i libcudnn6_6.0.21-1+cuda8.0_amd64.deb`
+      `sudo dpkg -i libcudnn6_6.0.21-1+cuda8.0_amd64.deb`
 
 1. Add the path and environment variable to the bashrc script:
 
-	    `cd ~`
-            `vim .bashrc`
+      `cd ~`
+      `vim .bashrc`
         
 	Insert the following two lines (the "export LD_LIBRARY..." is one line):
 	> export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
