@@ -25,9 +25,9 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 1. Upgrade the software distribution and cuds-drivers:
 
-    `sudo apt-get update`
-    `sudo apt-get upgrade`
-    `sudo apt-get install cuda-drivers`
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install cuda-drivers
 
 1. Install the cuDNN deb file:
 
