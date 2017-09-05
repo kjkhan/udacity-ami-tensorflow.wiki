@@ -17,7 +17,7 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 1. Transfer the downloaded file to your AWS EC2 instance.  On Mac and Linux, you can use “scp” (secure copy).  For example (replace xx.xx.xx.xx with your instance's public IP address):
 
-	`scp libcudnn6_6.0.21-1+cuda8.0_amd64.deb aind2@xx.xx.xx.xx:~/`
+    scp libcudnn6_6.0.21-1+cuda8.0_amd64.deb aind2@xx.xx.xx.xx:~/
 
 1. Log into the AWS EC2 instance:
 
