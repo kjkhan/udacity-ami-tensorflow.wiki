@@ -21,15 +21,18 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 1. On your local machine, download the "cuDNN v6.0 Runtime Library for Ubuntu16.04 (Deb)" from NVIDIA at: [https://developer.nvidia.com/rdp/cudnn-download](https://developer.nvidia.com/rdp/cudnn-download)
 
 1. Transfer the downloaded file to your AWS EC2 instance.  On Mac and Linux, you can use “scp” (secure copy).  For example (replace xx.xx.xx.xx with your instance's public IP address):
+
 	`scp libcudnn6_6.0.21-1+cuda8.0_amd64.deb aind2@xx.xx.xx.xx:~/`
 
 1. Log into the AWS EC2 instance:
+
 	`ssh aind2@xx.xx.xx.xx`
 
 1. Upgrade the software distribution and cuds-drivers:
-        `sudo apt-get update`
-	`sudo apt-get upgrade`
-       `sudo apt-get install cuda-drivers`
+
+`sudo apt-get update`
+`sudo apt-get upgrade`
+`sudo apt-get install cuda-drivers`
 
 1. Install the cuDNN deb file:
        `sudo dpkg -i libcudnn6_6.0.21-1+cuda8.0_amd64.deb`
