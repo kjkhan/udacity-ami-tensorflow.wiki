@@ -26,9 +26,7 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 1. Upgrade the software distribution and cuds-drivers:
 
 `sudo apt-get update`
-
 `sudo apt-get upgrade`
-
 `sudo apt-get install cuda-drivers`
 
 1. Install the cuDNN deb file:
@@ -38,7 +36,6 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 1. Add the path and environment variable to the bashrc script:
 
 	    `cd ~`
-
             `vim .bashrc`
         
 	Insert the following two lines (the "export LD_LIBRARY..." is one line):
@@ -58,9 +55,7 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 Optional:  You can “boost” your GPU by the following commands (see http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/accelerated-computing-instances.html#optimize_gpu):
 
     `sudo nvidia-smi -pm 1`
-
     `sudo nvidia-smi --auto-boost-default=0`
-
     `sudo nvidia-smi -ac 2505,875`
 
 Experimental:  You can also install the latest cuDNN (v7.0) and create symbolic links to v6.0.  I read of the improvements in v7.0 and it may be worth the extra step:
