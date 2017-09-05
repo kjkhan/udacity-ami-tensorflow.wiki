@@ -26,7 +26,9 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 1. Upgrade the software distribution and cuds-drivers:
 
     `sudo apt-get update`
+
     `sudo apt-get upgrade`
+
     `sudo apt-get install cuda-drivers`
 
 1. Install the cuDNN deb file:
@@ -36,6 +38,7 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 1. Add the path and environment variable to the bashrc script:
 
     `cd ~`
+
     `vim .bashrc`
         
 	Insert the following two lines (the "export LD_LIBRARY..." is one line):
