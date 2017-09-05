@@ -39,8 +39,8 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
     `vim .bashrc`
         
 	Insert the following two lines (the "export LD_LIBRARY..." is one line):
-	> export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
-        > export CUDA_HOME=/usr/local/cuda
+        `export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"`
+        `export CUDA_HOME=/usr/local/cuda`
 
 1. Reboot the AWS EC2 instance:
 
