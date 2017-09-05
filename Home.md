@@ -54,12 +54,11 @@ B.  Use TensorFlow v1.3.  This requires upgrading cuDNN to version 6.0 or higher
 
 Optional:  You can “boost” your GPU by the following commands (see http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/accelerated-computing-instances.html#optimize_gpu):
 
-    `sudo nvidia-smi -pm 1`
-    `sudo nvidia-smi --auto-boost-default=0`
-    `sudo nvidia-smi -ac 2505,875`
+    sudo nvidia-smi -pm 1
+    sudo nvidia-smi --auto-boost-default=0
+    sudo nvidia-smi -ac 2505,875
 
 Experimental:  You can also install the latest cuDNN (v7.0) and create symbolic links to v6.0.  I read of the improvements in v7.0 and it may be worth the extra step:
 
-    `cd /usr/lib/x86_64-linux-gnu/`
-
-    `sudo ln -s libcudnn.so.7 libcudnn.so.6`
+    cd /usr/lib/x86_64-linux-gnu/
+    sudo ln -s libcudnn.so.7 libcudnn.so.6
